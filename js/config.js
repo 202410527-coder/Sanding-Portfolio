@@ -40,6 +40,11 @@ const CERTS = [
     note: "Issued by DICT Digital Workforce Hub, 2026",
     img: "assets/cert5.jpg",
   },
+  {
+    title: "Computer System Servicing",
+    note: "Issued by Technical Educational and Skills Development Authority (TESDA), 2026",
+    img: "assests/NC CERT.jpg",
+  }
 ];
 // Projects: { title, note, story, img: "assets/p1.jpg", tags: ["UI Design"], link: "https://..." }
 // link = the website address people visit when they click "Visit website" (leave out if none)
