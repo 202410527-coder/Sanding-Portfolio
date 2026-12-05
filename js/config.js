@@ -51,7 +51,7 @@ const CERTS = [
 // tags can be: "UI Design", "Websites", "Graphics"
 const PROJECTS = [
   {
-  title: "Barangay Bulletin",
+  title: "Barangay Bulletin (in progress)",
   note: "A bulletin board for announcements",
   story: "First Webapp Project",
   img: "assets/project1.jpg",
