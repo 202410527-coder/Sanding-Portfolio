@@ -65,7 +65,6 @@ const PROJECTS = [
   img: "assets/logo.png",
   tags: ["Graphics"],
   }
-  ]
 ];
 // Testimonials: { quote: "Nice to work with!", name: "Person, role" }
 const TESTIMONIALS = [];
