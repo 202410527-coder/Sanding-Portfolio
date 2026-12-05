@@ -15,7 +15,7 @@ const TRANSLATIONS = {
     cv: "Download CV",
     avail: "Available for work",
     aboutP1:
-      "I am Neon M. Sanding, a motivated Bachelor of Science in Information Technology (BSIT) student with a strong interest in technology and digital media. I have basic knowledge in graphic design and video editing and I'm eager to learn and improve my skills further. I also have experience in data entry and data encoding, demonstrating my attention to detail and accuracy. With a passion for creativity and innovation, I aim to develop my expertise in IT and multimedia, contribute to meaningful projects, and continuously enhance both my technical and creative abilities through collaboration and hands-on experience.",
+      "I am Neon M. Sanding, a motivated Bachelor of Science in Information Technology (BSIT) student with a strong interest in technology and digital media. I have basic knowledge in graphic design and video editing and I'm eager to learn and improve my skills further. I also have experience in data entry, demonstrating my attention to detail and accuracy. With a passion for creativity and innovation, I aim to develop my expertise in IT and multimedia, contribute to meaningful projects, and continuously enhance both my technical and creative abilities through collaboration and hands-on experience.",
     learning: "Currently learning",
     stTools: "Tools",
     stProjects: "Projects",
