@@ -57,7 +57,15 @@ const PROJECTS = [
   img: "assets/project1.jpg",
   tags: ["Websites"],
   link: "https://gordon-heights-bulletin-pylo.onrender.com/",
-}
+  }
+  [
+  {
+  title: "Business Logo",
+  note: "Logo Design",
+  img: "assets/logo.png",
+  tags: ["Graphics"],
+  }
+  ]
 ];
 // Testimonials: { quote: "Nice to work with!", name: "Person, role" }
 const TESTIMONIALS = [];
